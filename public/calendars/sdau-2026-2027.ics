@@ -18,177 +18,170 @@ TZOFFSETTO:+0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:现代农业创新与乡村振兴战略【暂定】
+SUMMARY:现代农业创新与乡村振兴战略
 DTSTART;TZID=Asia/Shanghai:20260922T140000
 DTEND;TZID=Asia/Shanghai:20260922T154000
-DTSTAMP:20261004T013410Z
+DTSTAMP:20261201T062008Z
 UID:9c158fd077bf038ed35e996bea5474d3@sdau-calendar.yuanzhibx
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:课程
 DESCRIPTION:2026—2027学年第一学期，第3周\n教师：李强\n地
- 点：5S-206\n结束周次未知，按用户要求暂排至第20周（2027
- -01-24所在周）；具体上课时间来自原表。\n来源：2026-2027
- 学年课程汇总_更新版.xlsx；用户提供的校历和作息时间
- 表。\n教学周统一按2026-09-07为第1周周一计算。暂无节假
- 日停课、调课通知，按原课表保留；不推定实际开课。
-LAST-MODIFIED:20261004T013410Z
+ 点：5S-206\n第3—18周上课，最后一次为2027年1月5日。\n来
+ 源：2026-2027学年课程汇总_更新版.xlsx；用户提供的校历
+ 和作息时间表。\n教学周统一按2026-09-07为第1周周一计算
+ 。暂无节假日停课、调课通知，按原课表保留；不推定
+ 实际开课。
+LAST-MODIFIED:20261201T062008Z
 LOCATION:5S-206
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略【
- 暂定】
+DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:现代农业创新与乡村振兴战略【暂定】
+SUMMARY:现代农业创新与乡村振兴战略
 DTSTART;TZID=Asia/Shanghai:20260929T140000
 DTEND;TZID=Asia/Shanghai:20260929T154000
-DTSTAMP:20261004T013410Z
+DTSTAMP:20261201T062008Z
 UID:4fc24bd2e7792752b082c173c363df0d@sdau-calendar.yuanzhibx
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:课程
 DESCRIPTION:2026—2027学年第一学期，第4周\n教师：李强\n地
- 点：5S-206\n结束周次未知，按用户要求暂排至第20周（2027
- -01-24所在周）；具体上课时间来自原表。\n来源：2026-2027
- 学年课程汇总_更新版.xlsx；用户提供的校历和作息时间
- 表。\n教学周统一按2026-09-07为第1周周一计算。暂无节假
- 日停课、调课通知，按原课表保留；不推定实际开课。
-LAST-MODIFIED:20261004T013410Z
+ 点：5S-206\n第3—18周上课，最后一次为2027年1月5日。\n来
+ 源：2026-2027学年课程汇总_更新版.xlsx；用户提供的校历
+ 和作息时间表。\n教学周统一按2026-09-07为第1周周一计算
+ 。暂无节假日停课、调课通知，按原课表保留；不推定
+ 实际开课。
+LAST-MODIFIED:20261201T062008Z
 LOCATION:5S-206
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略【
- 暂定】
+DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:现代农业创新与乡村振兴战略【暂定】
+SUMMARY:现代农业创新与乡村振兴战略
 DTSTART;TZID=Asia/Shanghai:20261006T140000
 DTEND;TZID=Asia/Shanghai:20261006T154000
-DTSTAMP:20261004T013410Z
+DTSTAMP:20261201T062008Z
 UID:9cd72dc743d1b41b8b978fe7c244b50f@sdau-calendar.yuanzhibx
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:课程
 DESCRIPTION:2026—2027学年第一学期，第5周\n教师：李强\n地
- 点：5S-206\n结束周次未知，按用户要求暂排至第20周（2027
- -01-24所在周）；具体上课时间来自原表。\n来源：2026-2027
- 学年课程汇总_更新版.xlsx；用户提供的校历和作息时间
- 表。\n教学周统一按2026-09-07为第1周周一计算。暂无节假
- 日停课、调课通知，按原课表保留；不推定实际开课。
-LAST-MODIFIED:20261004T013410Z
+ 点：5S-206\n第3—18周上课，最后一次为2027年1月5日。\n来
+ 源：2026-2027学年课程汇总_更新版.xlsx；用户提供的校历
+ 和作息时间表。\n教学周统一按2026-09-07为第1周周一计算
+ 。暂无节假日停课、调课通知，按原课表保留；不推定
+ 实际开课。
+LAST-MODIFIED:20261201T062008Z
 LOCATION:5S-206
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略【
- 暂定】
+DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:现代农业创新与乡村振兴战略【暂定】
+SUMMARY:现代农业创新与乡村振兴战略
 DTSTART;TZID=Asia/Shanghai:20261013T140000
 DTEND;TZID=Asia/Shanghai:20261013T154000
-DTSTAMP:20261004T013410Z
+DTSTAMP:20261201T062008Z
 UID:b6fc3f827fb713e05027188f8ed2088a@sdau-calendar.yuanzhibx
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:课程
 DESCRIPTION:2026—2027学年第一学期，第6周\n教师：李强\n地
- 点：5S-206\n结束周次未知，按用户要求暂排至第20周（2027
- -01-24所在周）；具体上课时间来自原表。\n来源：2026-2027
- 学年课程汇总_更新版.xlsx；用户提供的校历和作息时间
- 表。\n教学周统一按2026-09-07为第1周周一计算。暂无节假
- 日停课、调课通知，按原课表保留；不推定实际开课。
-LAST-MODIFIED:20261004T013410Z
+ 点：5S-206\n第3—18周上课，最后一次为2027年1月5日。\n来
+ 源：2026-2027学年课程汇总_更新版.xlsx；用户提供的校历
+ 和作息时间表。\n教学周统一按2026-09-07为第1周周一计算
+ 。暂无节假日停课、调课通知，按原课表保留；不推定
+ 实际开课。
+LAST-MODIFIED:20261201T062008Z
 LOCATION:5S-206
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略【
- 暂定】
+DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:现代农业创新与乡村振兴战略【暂定】
+SUMMARY:现代农业创新与乡村振兴战略
 DTSTART;TZID=Asia/Shanghai:20261020T140000
 DTEND;TZID=Asia/Shanghai:20261020T154000
-DTSTAMP:20261004T013410Z
+DTSTAMP:20261201T062008Z
 UID:d7540c8a1cbff593a22013f95885c668@sdau-calendar.yuanzhibx
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:课程
 DESCRIPTION:2026—2027学年第一学期，第7周\n教师：李强\n地
- 点：5S-206\n结束周次未知，按用户要求暂排至第20周（2027
- -01-24所在周）；具体上课时间来自原表。\n来源：2026-2027
- 学年课程汇总_更新版.xlsx；用户提供的校历和作息时间
- 表。\n教学周统一按2026-09-07为第1周周一计算。暂无节假
- 日停课、调课通知，按原课表保留；不推定实际开课。
-LAST-MODIFIED:20261004T013410Z
+ 点：5S-206\n第3—18周上课，最后一次为2027年1月5日。\n来
+ 源：2026-2027学年课程汇总_更新版.xlsx；用户提供的校历
+ 和作息时间表。\n教学周统一按2026-09-07为第1周周一计算
+ 。暂无节假日停课、调课通知，按原课表保留；不推定
+ 实际开课。
+LAST-MODIFIED:20261201T062008Z
 LOCATION:5S-206
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略【
- 暂定】
+DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:现代农业创新与乡村振兴战略【暂定】
+SUMMARY:现代农业创新与乡村振兴战略
 DTSTART;TZID=Asia/Shanghai:20261027T140000
 DTEND;TZID=Asia/Shanghai:20261027T154000
-DTSTAMP:20261004T013410Z
+DTSTAMP:20261201T062008Z
 UID:b13013f78a51a7ff3104dfa54707cfd1@sdau-calendar.yuanzhibx
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:课程
 DESCRIPTION:2026—2027学年第一学期，第8周\n教师：李强\n地
- 点：5S-206\n结束周次未知，按用户要求暂排至第20周（2027
- -01-24所在周）；具体上课时间来自原表。\n来源：2026-2027
- 学年课程汇总_更新版.xlsx；用户提供的校历和作息时间
- 表。\n教学周统一按2026-09-07为第1周周一计算。暂无节假
- 日停课、调课通知，按原课表保留；不推定实际开课。
-LAST-MODIFIED:20261004T013410Z
+ 点：5S-206\n第3—18周上课，最后一次为2027年1月5日。\n来
+ 源：2026-2027学年课程汇总_更新版.xlsx；用户提供的校历
+ 和作息时间表。\n教学周统一按2026-09-07为第1周周一计算
+ 。暂无节假日停课、调课通知，按原课表保留；不推定
+ 实际开课。
+LAST-MODIFIED:20261201T062008Z
 LOCATION:5S-206
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略【
- 暂定】
+DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:现代农业创新与乡村振兴战略【暂定】
+SUMMARY:现代农业创新与乡村振兴战略
 DTSTART;TZID=Asia/Shanghai:20261103T140000
 DTEND;TZID=Asia/Shanghai:20261103T154000
-DTSTAMP:20261004T013410Z
+DTSTAMP:20261201T062008Z
 UID:0dc4e71d3b9e3e36c17819dbe0bba3ee@sdau-calendar.yuanzhibx
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:课程
 DESCRIPTION:2026—2027学年第一学期，第9周\n教师：李强\n地
- 点：5S-206\n结束周次未知，按用户要求暂排至第20周（2027
- -01-24所在周）；具体上课时间来自原表。\n来源：2026-2027
- 学年课程汇总_更新版.xlsx；用户提供的校历和作息时间
- 表。\n教学周统一按2026-09-07为第1周周一计算。暂无节假
- 日停课、调课通知，按原课表保留；不推定实际开课。
-LAST-MODIFIED:20261004T013410Z
+ 点：5S-206\n第3—18周上课，最后一次为2027年1月5日。\n来
+ 源：2026-2027学年课程汇总_更新版.xlsx；用户提供的校历
+ 和作息时间表。\n教学周统一按2026-09-07为第1周周一计算
+ 。暂无节假日停课、调课通知，按原课表保留；不推定
+ 实际开课。
+LAST-MODIFIED:20261201T062008Z
 LOCATION:5S-206
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略【
- 暂定】
+DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -244,27 +237,26 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:现代农业创新与乡村振兴战略【暂定】
+SUMMARY:现代农业创新与乡村振兴战略
 DTSTART;TZID=Asia/Shanghai:20261110T140000
 DTEND;TZID=Asia/Shanghai:20261110T154000
-DTSTAMP:20261004T013410Z
+DTSTAMP:20261201T062008Z
 UID:a5a449ef4878fe03f645c96b190cc806@sdau-calendar.yuanzhibx
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:课程
 DESCRIPTION:2026—2027学年第一学期，第10周\n教师：李强\n地
- 点：5S-206\n结束周次未知，按用户要求暂排至第20周（2027
- -01-24所在周）；具体上课时间来自原表。\n来源：2026-2027
- 学年课程汇总_更新版.xlsx；用户提供的校历和作息时间
- 表。\n教学周统一按2026-09-07为第1周周一计算。暂无节假
- 日停课、调课通知，按原课表保留；不推定实际开课。
-LAST-MODIFIED:20261004T013410Z
+ 点：5S-206\n第3—18周上课，最后一次为2027年1月5日。\n来
+ 源：2026-2027学年课程汇总_更新版.xlsx；用户提供的校历
+ 和作息时间表。\n教学周统一按2026-09-07为第1周周一计算
+ 。暂无节假日停课、调课通知，按原课表保留；不推定
+ 实际开课。
+LAST-MODIFIED:20261201T062008Z
 LOCATION:5S-206
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略【
- 暂定】
+DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -372,27 +364,26 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:现代农业创新与乡村振兴战略【暂定】
+SUMMARY:现代农业创新与乡村振兴战略
 DTSTART;TZID=Asia/Shanghai:20261117T140000
 DTEND;TZID=Asia/Shanghai:20261117T154000
-DTSTAMP:20261004T013410Z
+DTSTAMP:20261201T062008Z
 UID:f4babaa7afce9751f72833ee0d876fd0@sdau-calendar.yuanzhibx
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:课程
 DESCRIPTION:2026—2027学年第一学期，第11周\n教师：李强\n地
- 点：5S-206\n结束周次未知，按用户要求暂排至第20周（2027
- -01-24所在周）；具体上课时间来自原表。\n来源：2026-2027
- 学年课程汇总_更新版.xlsx；用户提供的校历和作息时间
- 表。\n教学周统一按2026-09-07为第1周周一计算。暂无节假
- 日停课、调课通知，按原课表保留；不推定实际开课。
-LAST-MODIFIED:20261004T013410Z
+ 点：5S-206\n第3—18周上课，最后一次为2027年1月5日。\n来
+ 源：2026-2027学年课程汇总_更新版.xlsx；用户提供的校历
+ 和作息时间表。\n教学周统一按2026-09-07为第1周周一计算
+ 。暂无节假日停课、调课通知，按原课表保留；不推定
+ 实际开课。
+LAST-MODIFIED:20261201T062008Z
 LOCATION:5S-206
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略【
- 暂定】
+DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -604,27 +595,26 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:现代农业创新与乡村振兴战略【暂定】
+SUMMARY:现代农业创新与乡村振兴战略
 DTSTART;TZID=Asia/Shanghai:20261124T140000
 DTEND;TZID=Asia/Shanghai:20261124T154000
-DTSTAMP:20261004T013410Z
+DTSTAMP:20261201T062008Z
 UID:244bf17469f6a177a412ea20fe7c227e@sdau-calendar.yuanzhibx
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:课程
 DESCRIPTION:2026—2027学年第一学期，第12周\n教师：李强\n地
- 点：5S-206\n结束周次未知，按用户要求暂排至第20周（2027
- -01-24所在周）；具体上课时间来自原表。\n来源：2026-2027
- 学年课程汇总_更新版.xlsx；用户提供的校历和作息时间
- 表。\n教学周统一按2026-09-07为第1周周一计算。暂无节假
- 日停课、调课通知，按原课表保留；不推定实际开课。
-LAST-MODIFIED:20261004T013410Z
+ 点：5S-206\n第3—18周上课，最后一次为2027年1月5日。\n来
+ 源：2026-2027学年课程汇总_更新版.xlsx；用户提供的校历
+ 和作息时间表。\n教学周统一按2026-09-07为第1周周一计算
+ 。暂无节假日停课、调课通知，按原课表保留；不推定
+ 实际开课。
+LAST-MODIFIED:20261201T062008Z
 LOCATION:5S-206
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略【
- 暂定】
+DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -863,27 +853,26 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:现代农业创新与乡村振兴战略【暂定】
+SUMMARY:现代农业创新与乡村振兴战略
 DTSTART;TZID=Asia/Shanghai:20261201T140000
 DTEND;TZID=Asia/Shanghai:20261201T154000
-DTSTAMP:20261004T013410Z
+DTSTAMP:20261201T062008Z
 UID:5469ebe161be42180ac32a90e4bd1f04@sdau-calendar.yuanzhibx
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:课程
 DESCRIPTION:2026—2027学年第一学期，第13周\n教师：李强\n地
- 点：5S-206\n结束周次未知，按用户要求暂排至第20周（2027
- -01-24所在周）；具体上课时间来自原表。\n来源：2026-2027
- 学年课程汇总_更新版.xlsx；用户提供的校历和作息时间
- 表。\n教学周统一按2026-09-07为第1周周一计算。暂无节假
- 日停课、调课通知，按原课表保留；不推定实际开课。
-LAST-MODIFIED:20261004T013410Z
+ 点：5S-206\n第3—18周上课，最后一次为2027年1月5日。\n来
+ 源：2026-2027学年课程汇总_更新版.xlsx；用户提供的校历
+ 和作息时间表。\n教学周统一按2026-09-07为第1周周一计算
+ 。暂无节假日停课、调课通知，按原课表保留；不推定
+ 实际开课。
+LAST-MODIFIED:20261201T062008Z
 LOCATION:5S-206
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略【
- 暂定】
+DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -1124,27 +1113,26 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:现代农业创新与乡村振兴战略【暂定】
+SUMMARY:现代农业创新与乡村振兴战略
 DTSTART;TZID=Asia/Shanghai:20261208T140000
 DTEND;TZID=Asia/Shanghai:20261208T154000
-DTSTAMP:20261004T013410Z
+DTSTAMP:20261201T062008Z
 UID:1686cd1d310e25eca250ad0f6b919384@sdau-calendar.yuanzhibx
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:课程
 DESCRIPTION:2026—2027学年第一学期，第14周\n教师：李强\n地
- 点：5S-206\n结束周次未知，按用户要求暂排至第20周（2027
- -01-24所在周）；具体上课时间来自原表。\n来源：2026-2027
- 学年课程汇总_更新版.xlsx；用户提供的校历和作息时间
- 表。\n教学周统一按2026-09-07为第1周周一计算。暂无节假
- 日停课、调课通知，按原课表保留；不推定实际开课。
-LAST-MODIFIED:20261004T013410Z
+ 点：5S-206\n第3—18周上课，最后一次为2027年1月5日。\n来
+ 源：2026-2027学年课程汇总_更新版.xlsx；用户提供的校历
+ 和作息时间表。\n教学周统一按2026-09-07为第1周周一计算
+ 。暂无节假日停课、调课通知，按原课表保留；不推定
+ 实际开课。
+LAST-MODIFIED:20261201T062008Z
 LOCATION:5S-206
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略【
- 暂定】
+DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -1359,27 +1347,26 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:现代农业创新与乡村振兴战略【暂定】
+SUMMARY:现代农业创新与乡村振兴战略
 DTSTART;TZID=Asia/Shanghai:20261215T140000
 DTEND;TZID=Asia/Shanghai:20261215T154000
-DTSTAMP:20261004T013410Z
+DTSTAMP:20261201T062008Z
 UID:7a6e6a97fec203124d7cbb0c9d984b89@sdau-calendar.yuanzhibx
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:课程
 DESCRIPTION:2026—2027学年第一学期，第15周\n教师：李强\n地
- 点：5S-206\n结束周次未知，按用户要求暂排至第20周（2027
- -01-24所在周）；具体上课时间来自原表。\n来源：2026-2027
- 学年课程汇总_更新版.xlsx；用户提供的校历和作息时间
- 表。\n教学周统一按2026-09-07为第1周周一计算。暂无节假
- 日停课、调课通知，按原课表保留；不推定实际开课。
-LAST-MODIFIED:20261004T013410Z
+ 点：5S-206\n第3—18周上课，最后一次为2027年1月5日。\n来
+ 源：2026-2027学年课程汇总_更新版.xlsx；用户提供的校历
+ 和作息时间表。\n教学周统一按2026-09-07为第1周周一计算
+ 。暂无节假日停课、调课通知，按原课表保留；不推定
+ 实际开课。
+LAST-MODIFIED:20261201T062008Z
 LOCATION:5S-206
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略【
- 暂定】
+DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -1568,27 +1555,26 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:现代农业创新与乡村振兴战略【暂定】
+SUMMARY:现代农业创新与乡村振兴战略
 DTSTART;TZID=Asia/Shanghai:20261222T140000
 DTEND;TZID=Asia/Shanghai:20261222T154000
-DTSTAMP:20261004T013410Z
+DTSTAMP:20261201T062008Z
 UID:ece9b2b0ec446421ec55ca985fb758e0@sdau-calendar.yuanzhibx
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:课程
 DESCRIPTION:2026—2027学年第一学期，第16周\n教师：李强\n地
- 点：5S-206\n结束周次未知，按用户要求暂排至第20周（2027
- -01-24所在周）；具体上课时间来自原表。\n来源：2026-2027
- 学年课程汇总_更新版.xlsx；用户提供的校历和作息时间
- 表。\n教学周统一按2026-09-07为第1周周一计算。暂无节假
- 日停课、调课通知，按原课表保留；不推定实际开课。
-LAST-MODIFIED:20261004T013410Z
+ 点：5S-206\n第3—18周上课，最后一次为2027年1月5日。\n来
+ 源：2026-2027学年课程汇总_更新版.xlsx；用户提供的校历
+ 和作息时间表。\n教学周统一按2026-09-07为第1周周一计算
+ 。暂无节假日停课、调课通知，按原课表保留；不推定
+ 实际开课。
+LAST-MODIFIED:20261201T062008Z
 LOCATION:5S-206
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略【
- 暂定】
+DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -1777,27 +1763,26 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:现代农业创新与乡村振兴战略【暂定】
+SUMMARY:现代农业创新与乡村振兴战略
 DTSTART;TZID=Asia/Shanghai:20261229T140000
 DTEND;TZID=Asia/Shanghai:20261229T154000
-DTSTAMP:20261004T013410Z
+DTSTAMP:20261201T062008Z
 UID:65f0c3fcdef725e7d1616b42e09c2af6@sdau-calendar.yuanzhibx
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:课程
 DESCRIPTION:2026—2027学年第一学期，第17周\n教师：李强\n地
- 点：5S-206\n结束周次未知，按用户要求暂排至第20周（2027
- -01-24所在周）；具体上课时间来自原表。\n来源：2026-2027
- 学年课程汇总_更新版.xlsx；用户提供的校历和作息时间
- 表。\n教学周统一按2026-09-07为第1周周一计算。暂无节假
- 日停课、调课通知，按原课表保留；不推定实际开课。
-LAST-MODIFIED:20261004T013410Z
+ 点：5S-206\n第3—18周上课，最后一次为2027年1月5日。\n来
+ 源：2026-2027学年课程汇总_更新版.xlsx；用户提供的校历
+ 和作息时间表。\n教学周统一按2026-09-07为第1周周一计算
+ 。暂无节假日停课、调课通知，按原课表保留；不推定
+ 实际开课。
+LAST-MODIFIED:20261201T062008Z
 LOCATION:5S-206
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略【
- 暂定】
+DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -1908,27 +1893,26 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:现代农业创新与乡村振兴战略【暂定】
+SUMMARY:现代农业创新与乡村振兴战略
 DTSTART;TZID=Asia/Shanghai:20270105T140000
 DTEND;TZID=Asia/Shanghai:20270105T154000
-DTSTAMP:20261004T013410Z
+DTSTAMP:20261201T062008Z
 UID:4846ae28b34342abc1b636b7c9cf6b4e@sdau-calendar.yuanzhibx
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:课程
 DESCRIPTION:2026—2027学年第一学期，第18周\n教师：李强\n地
- 点：5S-206\n结束周次未知，按用户要求暂排至第20周（2027
- -01-24所在周）；具体上课时间来自原表。\n来源：2026-2027
- 学年课程汇总_更新版.xlsx；用户提供的校历和作息时间
- 表。\n教学周统一按2026-09-07为第1周周一计算。暂无节假
- 日停课、调课通知，按原课表保留；不推定实际开课。
-LAST-MODIFIED:20261004T013410Z
+ 点：5S-206\n第3—18周上课，最后一次为2027年1月5日。\n来
+ 源：2026-2027学年课程汇总_更新版.xlsx；用户提供的校历
+ 和作息时间表。\n教学周统一按2026-09-07为第1周周一计算
+ 。暂无节假日停课、调课通知，按原课表保留；不推定
+ 实际开课。
+LAST-MODIFIED:20261201T062008Z
 LOCATION:5S-206
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略【
- 暂定】
+DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -2013,31 +1997,6 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:现代农业创新与乡村振兴战略【暂定】
-DTSTART;TZID=Asia/Shanghai:20270112T140000
-DTEND;TZID=Asia/Shanghai:20270112T154000
-DTSTAMP:20261004T013410Z
-UID:61e96ae272c884ee22f50ab5ecd94ca6@sdau-calendar.yuanzhibx
-SEQUENCE:0
-CATEGORIES:课程
-DESCRIPTION:2026—2027学年第一学期，第19周\n教师：李强\n地
- 点：5S-206\n结束周次未知，按用户要求暂排至第20周（2027
- -01-24所在周）；具体上课时间来自原表。\n来源：2026-2027
- 学年课程汇总_更新版.xlsx；用户提供的校历和作息时间
- 表。\n教学周统一按2026-09-07为第1周周一计算。暂无节假
- 日停课、调课通知，按原课表保留；不推定实际开课。
-LAST-MODIFIED:20261004T013410Z
-LOCATION:5S-206
-STATUS:TENTATIVE
-TRANSP:OPAQUE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略【
- 暂定】
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:农业工程与信息技术案例
 DTSTART;TZID=Asia/Shanghai:20270113T190000
 DTEND;TZID=Asia/Shanghai:20270113T204000
@@ -2089,33 +2048,6 @@ TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:30分钟后上课：农业工程与信息技术案例
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:现代农业创新与乡村振兴战略【暂定】
-DTSTART;TZID=Asia/Shanghai:20270119T140000
-DTEND;TZID=Asia/Shanghai:20270119T154000
-DTSTAMP:20261004T013410Z
-UID:eb8de69732dfff1d4efb0c47e89fab17@sdau-calendar.yuanzhibx
-SEQUENCE:0
-CATEGORIES:课程
-DESCRIPTION:2026—2027学年第一学期，第20周\n教师：李强\n地
- 点：5S-206\n结束周次未知，按用户要求暂排至第20周（2027
- -01-24所在周）；具体上课时间来自原表。\n来源：2026-2027
- 学年课程汇总_更新版.xlsx；用户提供的校历和作息时间
- 表。\n教学周统一按2026-09-07为第1周周一计算。暂无节假
- 日停课、调课通知，按原课表保留；不推定实际开课。\n
- 本次排课日期位于校历期末考试周；公共课结束周次暂
- 定，案例课原表包含第20周。
-LAST-MODIFIED:20261004T013410Z
-LOCATION:5S-206
-STATUS:TENTATIVE
-TRANSP:OPAQUE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:30分钟后上课：现代农业创新与乡村振兴战略【
- 暂定】
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
