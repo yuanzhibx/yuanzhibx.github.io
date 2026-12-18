@@ -49,6 +49,13 @@ const related = (await publishedPosts()).filter((other) =>
     </div>
   </div>
   <script>
+    // 宽表格允许键盘用户聚焦后左右滚动。
+    document.querySelectorAll<HTMLElement>('.prose table').forEach(table => {
+      const observer = new ResizeObserver(() => {
+        table.tabIndex = table.scrollWidth > table.clientWidth ? 0 : -1;
+      });
+      observer.observe(table);
+    });
     document.querySelectorAll<HTMLElement>('.prose pre').forEach((pre, index) => {
       const code = pre.querySelector('code');
       if (!code) return;

@@ -15,15 +15,13 @@ const featured = posts.filter((post) => post.data.featured);
 const latest = posts.filter((post) => !post.data.featured);
 ---
 <Base title={section.title} description={section.description}>
-  <div class="container page-shell">
-    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>{section.title}</span></nav>
-    <div class="content-grid">
-      <div class="section-main">
-        <header class="section-header">
-          <h1 class="page-title">{section.title}</h1>
-          <p class="section-description">{section.description}</p>
-          <svg class="small-geometry" viewBox="0 0 140 90" fill="none" aria-hidden="true"><circle cx="43" cy="42" r="31" stroke="#0057ff"/><path d="M74 48h59" stroke="#0057ff"/><circle cx="60" cy="60" r="6" fill="#5794ff"/></svg>
-        </header>
+  <header class="orbit-banner">
+    <div class="container">
+      <div><h1>{section.title}</h1><p>{{study:'学习笔记', coding:'编程实践', tools:'工具与效率'}[key]}</p></div>
+      <img src={`/orbit/${key}.webp`} alt=""/>
+    </div>
+  </header>
+  <div class="container archive">
         {posts.length === 0 ? (
           <section class="empty-state" aria-labelledby="empty-title">
             <span class="empty-mark" aria-hidden="true"></span>
@@ -34,24 +32,18 @@ const latest = posts.filter((post) => !post.data.featured);
         ) : (
           <div data-post-browser>
             <div class="filters" data-filters hidden>
-              {tags.length > 0 && <fieldset class="tag-filter"><legend class="sr-only">按主题筛选</legend><button type="button" data-tag="" aria-pressed="true">All topics</button>{tags.map((tag) => <button type="button" data-tag={tag} aria-pressed="false">{tag}</button>)}</fieldset>}
-              {types.length > 1 && <fieldset class="type-filter"><legend class="sr-only">按内容类型筛选</legend><button type="button" data-type-filter="" aria-pressed="true">All</button>{types.map((type) => <button type="button" data-type-filter={type} aria-pressed="false">{typeLabels[type]}</button>)}</fieldset>}
+              {tags.length > 0 && <fieldset class="tag-filter"><legend class="sr-only">按主题筛选</legend><button type="button" data-tag="" aria-pressed="true">全部主题</button>{tags.map((tag) => <button type="button" data-tag={tag} aria-pressed="false">{tag}</button>)}</fieldset>}
+              {types.length > 1 && <fieldset class="type-filter"><legend class="sr-only">按内容类型筛选</legend><button type="button" data-type-filter="" aria-pressed="true">全部类型</button>{types.map((type) => <button type="button" data-type-filter={type} aria-pressed="false">{typeLabels[type]}</button>)}</fieldset>}
             </div>
             <p class="sr-only" role="status" data-result-count></p>
-            {featured.length > 0 && <section class="post-group" data-post-group><h2>Featured</h2>{featured.map((post) => <PostCard post={post} featured />)}</section>}
-            {latest.length > 0 && <section class="post-group" data-post-group><h2>Latest Entries</h2>{latest.map((post) => <PostCard post={post} />)}</section>}
+            {featured.length > 0 && <section class="post-group" data-post-group><h2>精选文章</h2>{featured.map((post) => <PostCard post={post} featured />)}</section>}
+            {latest.length > 0 && <section class="post-group" data-post-group><h2>最新文章</h2>{latest.map((post) => <PostCard post={post} />)}</section>}
             <section class="empty-state" data-no-results hidden>
               <h2>No matching entries</h2><p>没有同时符合当前主题和类型的内容，请试试其他条件。</p>
               <button type="button" class="button" data-clear-filters>Clear filters</button>
             </section>
           </div>
         )}
-      </div>
-      <aside class="sidebar">
-        <section><h2>Focus</h2><ul>{section.focus.map((focus) => <li>{focus}</li>)}</ul></section>
-        <section><h2>About this space</h2><p>{section.about}</p></section>
-      </aside>
-    </div>
   </div>
   <script>
     const browser = document.querySelector<HTMLElement>('[data-post-browser]');

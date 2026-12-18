@@ -1,6 +1,9 @@
 ---
 import { site, navigation } from '../config/site';
 import '../styles/global.css';
+import '../styles/orbit.css';
+import { publishedPosts, postHref } from '../lib/posts';
+const entries = await publishedPosts();
 interface Props { title: string; description: string; wide?: boolean; noindex?: boolean; }
 const { title, description, wide = false, noindex = false } = Astro.props;
 const currentPath = Astro.url.pathname;
@@ -12,7 +15,7 @@ const currentPath = Astro.url.pathname;
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title === site.name ? title : `${title} · ${site.name}`}</title>
     <meta name="description" content={description} />
-    <meta name="theme-color" content="#ffffff" />
+    <meta name="theme-color" content="#000000" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
@@ -25,7 +28,7 @@ const currentPath = Astro.url.pathname;
     <a class="skip-link" href="#main">跳转到主要内容</a>
     <header class="site-header">
       <div class="container header-inner">
-        <a class="brand" href="/" aria-label="Yuanzhibx Home">{site.name}</a>
+        <a class="brand" href="/" aria-label="Yuanzhibx Home">Y</a>
         <button class="menu-toggle" type="button" aria-controls="main-navigation" aria-expanded="false" hidden>Menu <span aria-hidden="true">☰</span></button>
         <nav id="main-navigation" aria-label="Main navigation">
           {navigation.map((item) => {
@@ -33,8 +36,14 @@ const currentPath = Astro.url.pathname;
             return <a href={item.href} aria-current={active ? 'page' : undefined}>{item.label}</a>;
           })}
         </nav>
+        <button id="search" aria-label="搜索文章" hidden><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10" cy="10" r="8"/><path d="M16 16L23 23"/></svg></button>
       </div>
     </header>
+    <dialog aria-label="搜索文章">
+      <form method="dialog"><input type="search" autofocus placeholder="搜索标题或标签" aria-label="搜索标题或标签"/><button>关闭</button></form>
+      {entries.map(post => <a href={postHref(post)} data-search={[post.data.title,...post.data.tags].join(' ').toLowerCase()}>{post.data.title}</a>)}
+      <p hidden>没有匹配的文章</p>
+    </dialog>
     <main id="main" tabindex="-1"><slot /></main>
     <footer class="site-footer">
       <div class="container footer-inner">
@@ -42,10 +51,22 @@ const currentPath = Astro.url.pathname;
           <svg width="24" height="22" viewBox="0 0 24 22" fill="none" aria-hidden="true"><rect x="1.5" y="3" width="21" height="16" rx="1" stroke="currentColor" stroke-width="1.5"/><path d="m2 4 10 8L22 4" stroke="currentColor" stroke-width="1.5"/></svg>
           {site.email}
         </a>
-        <span>{site.name}</span>
+        <a href={site.socialLinks[0].href}>GitHub ↗</a>
       </div>
     </footer>
     <script>
+      const search = document.querySelector<HTMLButtonElement>('#search')!;
+      const dialog = document.querySelector('dialog')!;
+      const input = dialog.querySelector('input')!;
+      search.hidden = false;
+      search.onclick = () => dialog.showModal();
+      input.onkeydown = event => { if (event.key === "Escape") { event.preventDefault(); dialog.close(); } };
+      input.oninput = () => {
+        dialog.querySelectorAll<HTMLElement>('[data-search]').forEach(link => {
+          link.hidden = !link.dataset.search?.includes(input.value.trim().toLowerCase());
+        });
+        dialog.querySelector('p')!.hidden = !!dialog.querySelector('a:not([hidden])');
+      };
       const toggle = document.querySelector<HTMLButtonElement>('.menu-toggle');
       const nav = document.querySelector<HTMLElement>('#main-navigation');
       if (toggle && nav) {

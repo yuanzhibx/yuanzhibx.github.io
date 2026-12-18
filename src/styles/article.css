@@ -23,9 +23,9 @@
 /* 订阅和下载入口可在窄屏换行，不影响普通文章链接。 */
 .prose .calendar-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 .prose .calendar-actions a { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 10px 22px; border: 1px solid var(--blue); border-radius: 4px; text-decoration: none; line-height: 1.6; }
-.prose .calendar-subscribe { background: var(--blue); color: #fff; }
+.prose .calendar-subscribe { background: var(--blue); color: #000; }
 .prose .calendar-subscribe:hover { background: #0049da; color: #fff; }
-.prose .calendar-download { background: #fff; color: var(--blue); }
+.prose .calendar-download { background: transparent; color: var(--blue); }
 .prose .calendar-download:hover { background: var(--soft); }
 .prose ul, .prose ol { padding-left: 1.7em; }
 .prose li + li { margin-top: .4em; }

@@ -176,15 +176,15 @@ try {
   await page.setViewportSize({ width: 1536, height: 1024 });
   passed(`已检查 ${productionArticles.length} 篇正式文章的目录、内部链接、代码复制及桌面和手机布局`);
   await page.goto(production);
-  await expect(page.locator('.hero h1')).toHaveText('Yuanzhibx');
-  await expect(page.locator('.hero .introduction')).toHaveText('我是 Yuanzhibx，一名农业工程与信息技术专业的硕士研究生。在这里记录学习过程，分享编程实践与工具使用经验，探索如何用代码与 AI 解决学习中的具体问题。');
+  await expect(page.locator('.sunrise h1')).toHaveText('Yuanzhibx');
+  await expect(page.locator('.sunrise > div')).toHaveText('记录遥感、编程与 AI 学习实践。');
   assert.equal((await page.locator('body').innerText()).includes('颜丙旭'), false);
-  await page.getByRole('link', { name: 'Explore My Journey' }).click();
-  await expect(page).toHaveURL(/#journey$/);
+  await page.getByRole('link', { name: '浏览文章' }).click();
+  await expect(page).toHaveURL(/#latest$/);
   assert.ok(await page.evaluate(() => window.scrollY > 0));
   for (const section of ['Study', 'Coding', 'Tools']) {
     await page.goto(production);
-    await page.getByRole('link', { name: `Explore ${section}`, exact: true }).click();
+    await page.locator('#journey').getByRole('link', { name: new RegExp(section) }).click();
     await expect(page.locator('h1')).toHaveText(section);
   }
   for (const label of ['Home', 'Study', 'Coding', 'Tools', 'About']) {
@@ -364,8 +364,8 @@ try {
   await writeFile(settings, (await readFile(settings, 'utf8')).replace('showSectionImages: true', 'showSectionImages: false'));
   await runAstro(['build'], temporary);
   await page.goto(withPosts);
-  await expect(page.locator('.section-preview img')).toHaveCount(0);
-  await expect(page.locator('.section-preview')).toHaveCount(3);
+  await expect(page.locator('#journey > a img')).toHaveCount(0);
+  await expect(page.locator('#journey > a')).toHaveCount(3);
   await noOverflow(page);
   passed('关闭配图后保留完整的三板块文字和入口');
 

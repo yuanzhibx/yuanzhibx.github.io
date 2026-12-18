@@ -4,11 +4,11 @@ import Introduction from '../components/Introduction.astro';
 import { site, introductionText } from '../config/site';
 ---
 <Base title="About" description={introductionText}>
-  <div class="container page-shell">
+  <div class="container page-shell bio">
     <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>About</span></nav>
     <div class="about-grid">
       <section class="about-main">
-        <h1 class="page-title">About</h1>
+        <h1 class="page-title">About Me</h1>
         <h2 class="about-name">{site.name}</h2>
         <p class="about-tagline">{site.tagline}</p>
         <Introduction />
