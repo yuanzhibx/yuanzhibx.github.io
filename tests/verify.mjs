@@ -343,7 +343,20 @@ try {
   }
   const liveFiles = await filesIn(join(root, 'dist'));
   assert.ok(liveFiles.includes(join(root, 'dist/soil/index.html')), '缺少山东耕地地图入口');
-  assert.equal(liveFiles.filter((file) => file.endsWith('.html')).length, 7 + productionArticles.length);
+  const atlas = join(root, 'dist/atlas/index.html');
+  assert.ok(liveFiles.includes(atlas), '缺少土地利用图谱入口');
+  assert.equal(liveFiles.filter((file) => file.endsWith('.html')).length, 8 + productionArticles.length);
+  assert.equal(/data:image\/tiff;base64|CLCD_\d{4}\.tif|sample\.local\//i.test(await readFile(atlas, 'utf8')), false, '图谱不应包含本地研究数据');
+  const tool = await context.newPage();
+  tool.on('pageerror', (error) => errors.push(error.message));
+  await tool.goto(production + '/tools/');
+  await tool.locator('a[href="/atlas/"]').click();
+  await expect(tool).toHaveURL(production + '/atlas/');
+  await tool.getByRole('button', {name:'体验模拟示例'}).click();
+  await expect(tool.locator('.amount')).toContainText('公顷');
+  await noOverflow(tool);
+  await tool.close();
+  passed('工具页可打开土地利用图谱和模拟示例，未内嵌本地研究数据');
   assert.equal(liveFiles.some((file) => /test-project|test-soil|test-related|hidden-draft|default-draft/.test(file)), false);
   passed('显式草稿和默认草稿均无路由、无列表、无构建正文；正式目录没有任何测试文章');
 

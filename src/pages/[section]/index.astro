@@ -22,6 +22,12 @@ const latest = posts.filter((post) => !post.data.featured);
     </div>
   </header>
   <div class="container archive">
+        {key === 'tools' && (
+          <a class="atlas-entry" href="/atlas/">
+            <span><strong>土地利用变化图谱</strong><small>LandAtlas V2.0 · 多期影像分类与地类变化分析</small></span>
+            <span>打开工具 ↗</span>
+          </a>
+        )}
         {posts.length === 0 ? (
           <section class="empty-state" aria-labelledby="empty-title">
             <span class="empty-mark" aria-hidden="true"></span>
@@ -95,3 +101,12 @@ const latest = posts.filter((post) => !post.data.featured);
     }
   </script>
 </Base>
+
+<style>
+  .atlas-entry { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:22px 0; margin:0 0 30px; border-block:1px solid #ffffff35; text-decoration:none; color:inherit; }
+  .atlas-entry strong { display:block; font-size:clamp(20px,2vw,26px); font-weight:600; }
+  .atlas-entry small { display:block; margin-top:6px; color:#b6c3d0; line-height:1.6; }
+  .atlas-entry>span:last-child { white-space:nowrap; color:#a9d5ff; }
+  .atlas-entry:hover strong { text-decoration:underline; text-underline-offset:5px; }
+  @media(max-width:480px){.atlas-entry{align-items:flex-start;flex-direction:column;gap:8px}}
+</style>
